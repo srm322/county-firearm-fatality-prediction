@@ -62,12 +62,9 @@ The second command rebuilds `data/combined_counties.csv` from the raw files. The
 
 Washington, DC is left out because the gun and fatality data don't cover it. The BEA reports some Virginia cities together with their neighboring county, and Maui with Kalawao in Hawaii. That combined income is split evenly between them.
 
-## Team
+## Credits
 
-- [Sam Markovich](https://github.com/srm322): data collection, cleaning and merging
-- [@Hamzucc](https://github.com/Hamzucc): models and evaluation
-- [@mmw423](https://github.com/mmw423): replication write-up
-- [@tyr223](https://github.com/tyr223): project team
+This was a group project. [Sam Markovich](https://github.com/srm322) did the data collection, cleaning and merging. Other contributors wrote the original modeling notebook and the replication write-up.
 
 ## Changes since the class submission
 
